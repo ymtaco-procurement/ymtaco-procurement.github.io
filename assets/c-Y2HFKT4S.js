@@ -1,0 +1,1 @@
+import{a}from"./c-ZU63FBZ5.js";var r;(function(t){t.Dark="DARK",t.Light="LIGHT",t.Default="DEFAULT"})(r||(r={}));var o;(function(t){t.None="NONE",t.Slide="SLIDE",t.Fade="FADE"})(o||(o={}));var e=o,n=r;var i=a("StatusBar");export{o as Animation,i as StatusBar,e as StatusBarAnimation,n as StatusBarStyle,r as Style};
